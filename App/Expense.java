@@ -21,4 +21,9 @@ public class Expense {
            "Category: " + category + "\n" +
            "Cost: " + cost + "\n";
   }
+
+  //Upgrades
+  public String toFileString() {
+    return title + "," + category + "," + cost;
+  }
 }
